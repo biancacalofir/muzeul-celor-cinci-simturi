@@ -1,1 +1,280 @@
-<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Camera aromelor ascunse – SenseLab</title><link rel="stylesheet" href="style.css"></head><body style="--accent:#66d8b0"><nav aria-label="Navigare" class="topbar"><a class="brand" href="index.html"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 2 22 7v10l-10 5-10-5V7Z"></path><path d="m2 7 10 5 10-5M12 12v10"></path><circle cx="12" cy="7" r="1"></circle></svg><span>SENSELAB<small>Laboratorul celor cinci simțuri</small></span></a><span class="nav-status">Terminal activ</span></nav><main class="room-main"><a class="back" href="index.html#laborator">← Înapoi la harta laboratorului</a><section class="hero room-hero"><div><div class="eyebrow">CAMERA 03 / 05 · Nasul</div><h1>Camera aromelor ascunse</h1><p>Senzorul de miros nu mai recunoaște mesajele chimice. Descoperă cum ajung moleculele odorante la receptori și de ce un miros constant poate deveni mai puțin sesizabil.</p><span class="signal">Sistem senzorial dezactivat</span></div><div class="hero-sensor"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 3c-1 4-1 7-3 10-1 2-3 2-3 4 0 2 3 3 5 1 1 2 3 2 4 0 2 1 4 0 4-2 0-1-2-2-3-3L14 3"></path></svg></div></section><div class="room-progress"><div class="progress-label"><span>Progresul camerei</span><strong id="roomCount">0 / 3</strong></div><div class="track"><span id="roomBar"></span></div><div class="step-tags"><span id="tag0">01 · Experimentează</span><span id="tag1">02 · Aplică</span><span id="tag2">03 · Verifică</span></div></div><section class="lab-panel"><div class="eyebrow">DOSAR DE CERCETARE</div><h2>Descoperă nasul</h2><div class="facts"><article class="fact"><h3>Cavitatea nazală</h3><p>Aerul inspirat transportă molecule odorante către regiunea olfactivă.</p></article><article class="fact"><h3>Mucoasa olfactivă</h3><p>Se află în partea superioară a cavității nazale și conține neuroni receptori olfactivi.</p></article><article class="fact"><h3>Receptorii olfactivi</h3><p>Moleculele odorante interacționează cu receptorii și declanșează semnale nervoase.</p></article><article class="fact"><h3>Bulbul olfactiv</h3><p>Primește informația de la neuronii olfactivi și o transmite către alte regiuni ale creierului.</p></article><article class="fact"><h3>Adaptarea olfactivă</h3><p>La expunere continuă, percepția unui miros poate scădea, chiar dacă sursa rămâne prezentă.</p></article><article class="fact"><h3>Protecție</h3><p>Nu mirosi substanțe necunoscute sau iritante pentru a le identifica.</p></article></div></section><section class="lab-panel" id="experiment"><div class="eyebrow">01 / EXPERIMENT VIRTUAL</div><h2>Testează adaptarea olfactivă</h2><p>Schimbă concentrația relativă și timpul de expunere. Observă răspunsul ilustrativ. Valorile nu sunt măsurători biologice și nu reprezintă un test al mirosului.</p><div id="modelView" class="model-view" aria-label="Model interactiv"></div><p id="modelText" class="model-text" aria-live="polite"></p><div class="control-grid"><label class="control" for="conc">Concentrație relativă <output id="concVal">60 %</output><input type="range" id="conc" min="0" max="100" value="60" data-unit="%"></label><label class="control" for="time">Timp de expunere (model) <output id="timeVal">0 s</output><input type="range" id="time" min="0" max="60" value="0" data-unit="s"></label></div><div class="probes"><article class="probe" id="probe0"><span class="num">1</span><div><b>Proba 1</b><p>Simulează începutul expunerii: concentrație ≥ 60%, timp 0 s.</p><button class="secondary" data-probe="0" >Verifică proba 1</button><div id="pf0" aria-live="polite"></div></div></article><article class="probe" id="probe1"><span class="num">2</span><div><b>Proba 2</b><p>Păstrează concentrația la fel și crește timpul la cel puțin 45 s.</p><button class="secondary" data-probe="1" disabled>Verifică proba 2</button><div id="pf1" aria-live="polite"></div></div></article></div><details><summary>Ai nevoie de un indiciu?</summary><p>Simulează începutul expunerii: concentrație ≥ 60%, timp 0 s. Apoi urmează instrucțiunile probei 2 și compară rezultatele.</p></details></section><section class="lab-panel"><div class="eyebrow">02 / APLICĂ</div><h2>Refă traseul olfactiv</h2><p>Selectează etapa potrivită pentru fiecare mesaj al senzorului.</p><form id="matching"><label class="match" for="m0"><span>1. Stimulul</span><select id="m0"><option value="">Alege...</option><option value="0">Unde sonore</option><option value="1">Molecule odorante</option><option value="2">Lumină</option></select><small id="mf0" aria-live="polite"></small></label><label class="match" for="m1"><span>2. Locul receptorilor</span><select id="m1"><option value="">Alege...</option><option value="0">Mucoasa olfactivă</option><option value="1">Timpan</option><option value="2">Retină</option></select><small id="mf1" aria-live="polite"></small></label><label class="match" for="m2"><span>3. Prima stație de prelucrare</span><select id="m2"><option value="">Alege...</option><option value="0">Cristalin</option><option value="1">Bulb olfactiv</option><option value="2">Derm</option></select><small id="mf2" aria-live="polite"></small></label><label class="match" for="m3"><span>4. Interpretarea senzației</span><select id="m3"><option value="">Alege...</option><option value="0">Creier</option><option value="1">Pavilion</option><option value="2">Pupilă</option></select><small id="mf3" aria-live="polite"></small></label><button>Verifică asocierile</button><p class="feedback" id="matchFeedback" aria-live="polite">Completează toate alegerile.</p></form></section><section class="lab-panel"><div class="eyebrow">03 / TEST DE SECURITATE</div><h2>Deblochează cifra secretă</h2><form id="quiz"><fieldset><legend>1. De ce simți mai puțin un parfum după un timp?</legend><label class="opt"><input type="radio" name="q0" value="0">Mirosul devine lumină</label><label class="opt"><input type="radio" name="q0" value="1">Poate apărea adaptarea olfactivă</label><label class="opt"><input type="radio" name="q0" value="2">Nasul nu mai are receptori</label><div class="answer" id="qf0" aria-live="polite"></div></fieldset><fieldset><legend>2. Unde se află receptorii olfactivi?</legend><label class="opt"><input type="radio" name="q1" value="0">În mucoasa olfactivă</label><label class="opt"><input type="radio" name="q1" value="1">Pe timpan</label><label class="opt"><input type="radio" name="q1" value="2">În cristalin</label><div class="answer" id="qf1" aria-live="polite"></div></fieldset><fieldset><legend>3. Cum procedezi lângă o substanță necunoscută?</legend><label class="opt"><input type="radio" name="q2" value="0">O miroși profund</label><label class="opt"><input type="radio" name="q2" value="1">O încălzești</label><label class="opt"><input type="radio" name="q2" value="2">Eviți inhalarea directă și ceri ajutorul unui adult</label><div class="answer" id="qf2" aria-live="polite"></div></fieldset><button>Verifică răspunsurile</button><p class="feedback" id="quizFeedback" aria-live="polite">Rezolvă ambele probe și asocierile înainte de finalizare.</p></form></section><section class="lab-panel victory" id="success" hidden><div class="eyebrow">ACCES AUTORIZAT</div><h2>Sistemul senzorial a fost restabilit!</h2><p>Cifra ta secretă:</p><div class="secret">8</div><p>Când intri într-o cameră parfumată, mirosul poate părea intens la început și mai slab mai târziu.</p><a class="button" href="index.html#laborator">Înapoi la harta laboratorului →</a></section><div class="endspace"></div></main><script src="script.js"></script><script type="application/json" id="roomData">{"id": "nasul", "num": 3, "digit": "8", "title": "Camera aromelor ascunse", "subject": "Nasul", "color": "#66d8b0", "mission": "Senzorul de miros nu mai recunoaște mesajele chimice. Descoperă cum ajung moleculele odorante la receptori și de ce un miros constant poate deveni mai puțin sesizabil.", "facts": [["Cavitatea nazală", "Aerul inspirat transportă molecule odorante către regiunea olfactivă."], ["Mucoasa olfactivă", "Se află în partea superioară a cavității nazale și conține neuroni receptori olfactivi."], ["Receptorii olfactivi", "Moleculele odorante interacționează cu receptorii și declanșează semnale nervoase."], ["Bulbul olfactiv", "Primește informația de la neuronii olfactivi și o transmite către alte regiuni ale creierului."], ["Adaptarea olfactivă", "La expunere continuă, percepția unui miros poate scădea, chiar dacă sursa rămâne prezentă."], ["Protecție", "Nu mirosi substanțe necunoscute sau iritante pentru a le identifica."]], "model": "Testează adaptarea olfactivă", "intro": "Schimbă concentrația relativă și timpul de expunere. Observă răspunsul ilustrativ. Valorile nu sunt măsurători biologice și nu reprezintă un test al mirosului.", "controls": [["conc", "Concentrație relativă", 0, 100, 60, "%"], ["time", "Timp de expunere (model)", 0, 60, 0, "s"]], "probes": [["Simulează începutul expunerii: concentrație ≥ 60%, timp 0 s.", "conc >= 60 && time === 0", "La începutul expunerii, mirosul este mai ușor de sesizat."], ["Păstrează concentrația la fel și crește timpul la cel puțin 45 s.", "conc === remembered && time >= 45", "Răspunsul ilustrativ scade chiar dacă sursa mirosului rămâne aceeași."]], "task_title": "Refă traseul olfactiv", "task_text": "Selectează etapa potrivită pentru fiecare mesaj al senzorului.", "items": [["1. Stimulul", ["Unde sonore", "Molecule odorante", "Lumină"], 1], ["2. Locul receptorilor", ["Mucoasa olfactivă", "Timpan", "Retină"], 0], ["3. Prima stație de prelucrare", ["Cristalin", "Bulb olfactiv", "Derm"], 1], ["4. Interpretarea senzației", ["Creier", "Pavilion", "Pupilă"], 0]], "quiz": [["De ce simți mai puțin un parfum după un timp?", ["Mirosul devine lumină", "Poate apărea adaptarea olfactivă", "Nasul nu mai are receptori"], 1, "Expunerea continuă poate reduce sensibilitatea la un miros."], ["Unde se află receptorii olfactivi?", ["În mucoasa olfactivă", "Pe timpan", "În cristalin"], 0, "Mucoasa olfactivă conține neuroni receptori specializați."], ["Cum procedezi lângă o substanță necunoscută?", ["O miroși profund", "O încălzești", "Eviți inhalarea directă și ceri ajutorul unui adult"], 2, "Nu folosi mirosul ca test pentru siguranța substanțelor."]], "transfer": "Când intri într-o cameră parfumată, mirosul poate părea intens la început și mai slab mai târziu.", "source": "https://www.nidcd.nih.gov/health/smell-disorders"}</script><script src="room.js"></script></body></html>
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camera aromelor ascunse – Codul celor cinci simțuri</title>
+<style>
+:root{color-scheme:dark;--bg:#09171b;--panel:#10272c;--line:#355957;--mint:#98efc4;--ink:#f2fbf7;--muted:#bed7cf;--amber:#ffd89a;--ok:#b4ffd4;--warn:#ffd492;--rose:#ffb9ae;--chip:#173a31}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:radial-gradient(circle at top right,#214f42 0,transparent 34%),#08161b;color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a,button,input{font:inherit}a{color:var(--mint)}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}[hidden]{display:none!important}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1080px;margin:auto;padding:0 24px 44px}.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0 8px;gap:12px}.brand{font-size:.78rem;letter-spacing:.13em;font-weight:800;text-decoration:none}.tag{display:inline-block;padding:5px 12px;border-radius:999px;border:1px solid #527a6d;background:#17392f;color:#c8f6d9;font-size:.74rem;letter-spacing:.07em}.back{font-size:.95rem}
+.hero{display:grid;grid-template-columns:1fr 136px;gap:20px;align-items:center;padding:clamp(24px,4vw,42px);margin:10px 0 18px;border-radius:26px;border:1px solid #54786f;background:linear-gradient(120deg,#173f33,#123038)}.hero h1{margin:10px 0 14px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.04;letter-spacing:-.05em}.hero p{max-width:690px;color:#d6ebe2}.eyebrow{font-size:.76rem;font-weight:800;letter-spacing:.16em;color:var(--mint)}.hero svg{width:100%;height:auto}
+.panel,.progress{margin:16px 0;padding:clamp(18px,3vw,28px);border-radius:20px;border:1px solid var(--line);background:linear-gradient(145deg,#132d31,#0d2328)}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.muted{color:var(--muted);font-size:.92rem}.track{height:8px;border-radius:999px;background:#304c49;overflow:hidden;margin:12px 0}.track span{display:block;height:100%;width:0;background:linear-gradient(90deg,#76ddb0,#b4ffd4)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.steps span{padding:7px;border:1px solid #496661;border-radius:10px;text-align:center;font-size:.82rem;color:#b7d0c8}.steps .active{background:#23483d;border-color:#97eebf;color:#defbe9}.steps .done{background:#1d4337;border-color:#84d9a6;color:#caf7dc}
+.panel h2{margin:6px 0 12px;font-size:clamp(1.35rem,3vw,2rem);line-height:1.16}.panel p{margin:10px 0 14px;color:var(--muted)}.layout{display:grid;grid-template-columns:1.18fr .98fr;gap:18px;align-items:start}.diagram{padding:10px;background:#f4f8f3;border:1px solid #d4e6da;border-radius:16px;color:#23473d}.diagram svg{display:block;width:100%;height:auto}.diagram small{display:block;margin-top:5px;text-align:center;color:#587166;font-size:.78rem}.anatomy .feature{transition:filter .2s,stroke-width .2s,fill .2s}.anatomy .feature.lit{filter:drop-shadow(0 0 5px rgba(29,112,72,.45));stroke:#1e7048!important;stroke-width:3.2!important}.anatomy .feature[data-part="0"].lit{fill:rgba(255,241,194,.42)!important}.anatomy .feature[data-part="1"].lit{fill:#ffe38a!important}.anatomy .feature[data-part="2"].lit{fill:#97b6e0!important}.anatomy .feature[data-part="3"].lit{fill:#e6dcfb!important}.parts{display:grid;gap:9px}.part,.choice,.tile{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:12px;border:1px solid #4d6d66;background:#17373a;color:var(--ink)}.part[aria-pressed=true],.choice:has(input:checked){background:#244d3d;border-color:#9aeec3}.part.visited::after{content:' ✓';font-weight:800;color:#aef7ce}.readout{min-height:122px;margin-top:12px;padding:14px;border-radius:14px;border:1px solid #53796b;background:#173932}.readout h3{margin:0;color:#c6f8da;font-size:1.08rem}.readout p{margin:6px 0;color:#e4f3eb}
+.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border-radius:12px;text-decoration:none;border:1px solid #9aefc5;background:#9aefc5;color:#102a23;font-weight:780}.secondary{background:#17343a;color:#d8f0e5;border-color:#547a71}.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}.locked{padding:14px;border-radius:14px;border:1px dashed #53756d;background:#0d2327;color:#b3ccc4}.feedback{min-height:26px;margin:10px 0;font-weight:670}.feedback.ok{color:var(--ok)}.feedback.bad{color:var(--warn)}.choice{display:flex;gap:10px;align-items:flex-start;cursor:pointer;margin:7px 0}.choice input{margin-top:5px;accent-color:#85e5b3;flex:none}
+.note{padding:12px 14px;border-radius:12px;border-left:4px solid #8bdcb1;background:#183b32;color:#e5f8eb}.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{padding:14px;border-radius:16px;border:1px solid #466761;background:#10272c}.card h3{margin:0 0 8px;font-size:1.08rem}.card p{margin:8px 0 0;font-size:.94rem}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{padding:5px 10px;border-radius:999px;background:var(--chip);border:1px solid #456b5f;color:#daf2e6;font-size:.79rem}.sim{padding:8px;background:#f4f8f3;border:1px solid #d4e6da;border-radius:14px;color:#22453b}.sim svg{display:block;width:100%;height:auto}.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:.82rem}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;background:#23a478}.legend i.bad{background:#de7a62}.legend i.gold{background:#c79e3d}
+.prediction{padding:14px;border-radius:14px;border:1px solid #486962;background:#112b2e;margin-bottom:14px}.prediction h3{margin:0 0 8px}.sim-wrap .odor{opacity:0;transform:translateX(0);transition:transform 1.2s linear,opacity .35s}.sim-wrap.play .odor{opacity:1}.sim-wrap.open.play .odor{transform:translate(155px,-12px)}.sim-wrap.blocked.play .odor{transform:translate(100px,18px)}.sim-wrap .arrow{opacity:.2;transition:opacity .35s}.sim-wrap.play.open .arrow-flow{opacity:1}.sim-wrap.play.open .signal{opacity:1}.sim-wrap.play.blocked .signal{opacity:.45}.sim-wrap.play.blocked .barrier{opacity:1}.sim-wrap .signal{opacity:.15;transition:opacity .4s}.sim-wrap .barrier{opacity:.3;transition:opacity .4s}.sim-result{min-height:72px}
+.sequence{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.slot{min-height:76px;display:grid;place-items:center;text-align:center;padding:10px;border-radius:12px;border:1px dashed #668c7f;background:#0c2126;color:#d3e9dd;font-size:.84rem}.slot.filled{border-style:solid;background:#214a39;border-color:#8ad5a9}.order{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.tile{font-weight:650}.tile:disabled{opacity:.42}.hint{margin-top:14px;padding:10px 14px;border-radius:12px;border:1px solid #73674a;background:#342f23;color:#ffe0a2}.hint summary{cursor:pointer;font-weight:700}.hint p{margin:6px 0 0;color:#efd9ab}.victory{text-align:center;background:radial-gradient(ellipse at 50% 18%,#285f43,#102f29 75%);border-color:#85d9a7}.digit{margin:16px auto;width:118px;height:118px;display:grid;place-items:center;border-radius:22px;border:1px solid #88e3ae;background:#163c2d;color:#c0ffda;font-size:4.7rem;font-weight:900;line-height:1}.small{font-size:.82rem;color:#bad2ca}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media (max-width:760px){.wrap{padding:0 14px 28px}.hero{grid-template-columns:1fr}.hero svg{display:none}.tag{display:none}.layout,.compare{grid-template-columns:1fr}.steps span{font-size:.72rem}.sequence{grid-template-columns:repeat(2,1fr)}.readout{min-height:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.sim-wrap .molecule-group{opacity:0}.sim-wrap.play .molecule-group{opacity:1}.sim-wrap .air-path{opacity:.42}.sim-wrap.play .air-path{opacity:1}.sim-wrap .signal{opacity:.3}.sim-wrap.open.play .signal{opacity:1}.sim-wrap.blocked.play .signal{opacity:.5}.anatomy .feature[data-part="0"].lit{fill:#fff0c7!important}.anatomy .feature[data-part="1"].lit{fill:none!important;stroke:#d69b24!important;stroke-width:9!important}.anatomy .feature[data-part="2"].lit{fill:#f4cd74!important}.anatomy .feature[data-part="3"].lit{fill:#e2d9f5!important}.legend i.air{background:#3b9ab2}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav"><a class="brand" href="index.html">◈ CODUL CELOR CINCI SIMȚURI</a><span class="tag">TERMINAL OLFACTIV</span></nav>
+  <a class="back" id="back" href="index.html#laborator">← Înapoi la harta laboratorului</a>
+  <header class="hero">
+    <div>
+      <div class="eyebrow">CAMERA 03 / 05 · NASUL</div>
+      <h1>Camera aromelor ascunse</h1>
+      <p>Detectorul olfactiv al laboratorului nu mai transmite semnalul corect. Urmărește drumul mirosului, compară un nas liber cu un nas înfundat și repară circuitul pentru a afla cifra secretă.</p>
+      <span class="tag">MISIUNE · RESTABILEȘTE MIROSUL</span>
+    </div>
+    <svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="68" fill="none" stroke="#86ddb0" stroke-dasharray="4 7"/><circle cx="75" cy="75" r="52" fill="#265441"/><path d="M84 34Q72 59 61 82Q57 92 62 97Q70 104 80 98Q86 104 95 102Q109 98 98 82L94 36" fill="none" stroke="#c1f8d8" stroke-width="4" stroke-linecap="round"/><g fill="#9ff4be"><circle cx="26" cy="76" r="3"/><circle cx="34" cy="64" r="4"/><circle cx="44" cy="88" r="3"/></g></svg>
+  </header>
+
+  <section id="blockedPage" class="panel" hidden>
+    <h2>Acces blocat</h2>
+    <p>Rezolvă mai întâi camerele ochiului și urechii.</p>
+    <a class="primary" href="index.html#laborator">Înapoi la laborator</a>
+  </section>
+
+  <main id="game">
+    <section class="progress">
+      <div class="row"><b>Progresul camerei</b><span id="progressText" class="muted">0 / 3 misiuni</span></div>
+      <div class="track" id="track" role="progressbar" aria-label="Progres" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><span id="bar"></span></div>
+      <div class="steps"><span id="step0" class="active">01 · Anatomie</span><span id="step1">02 · Comparație</span><span id="step2">03 · Cod final</span></div>
+    </section>
+
+    <section id="stage0" class="panel">
+      <div class="eyebrow">MISIUNEA 01</div>
+      <h2>Descoperă traseul mirosului</h2>
+      <p>Selectează pe rând structurile marcate. Vei vedea unde se află și ce rol au în perceperea mirosului.</p>
+      <div class="layout">
+        <div class="diagram anatomy">
+          <svg viewBox="0 0 470 324" role="img" aria-label="Secțiune sagitală simplificată a capului și căii olfactive">
+    <defs><marker id="anatomy-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#3b9ab2"/></marker><clipPath id="anatomy-clip"><path d="M153 24 Q192 7 246 10 Q337 6 385 47 Q414 78 414 133 L407 239 Q405 271 382 290 L202 290 Q186 283 182 271 L154 264 Q142 258 145 244 Q127 241 128 231 L136 215 Q124 211 110 210 L88 210 Q75 207 79 195 Q86 181 103 157 L133 115 Q139 103 139 83 Q136 45 153 24Z"/></clipPath></defs>
+    <rect width="470" height="324" rx="13" fill="#f7faf6"/>
+    <!-- Sagittal teaching section: face and cranial cavity -->
+    <path d="M153 24 Q192 7 246 10 Q337 6 385 47 Q414 78 414 133 L407 239 Q405 271 382 290 L202 290 Q186 283 182 271 L154 264 Q142 258 145 244 Q127 241 128 231 L136 215 Q124 211 110 210 L88 210 Q75 207 79 195 Q86 181 103 157 L133 115 Q139 103 139 83 Q136 45 153 24Z" fill="#f2d5c4" stroke="#ae8373" stroke-width="1.8"/>
+    <!-- Brain is inside the cranium; only simplified cerebral tissue is shown -->
+    <path class="feature" data-part="3" d="M174 35 Q212 15 265 19 Q326 18 363 44 Q391 66 391 101 Q390 128 366 138 Q340 148 318 130 L283 108 Q259 89 231 93 L181 98 Q160 99 154 83 Q149 58 174 35Z" fill="#d9d4e6" stroke="#9b91b0" stroke-width="1.7"/>
+    <g fill="none" stroke="#b3a8c9" stroke-width="1.7" stroke-linecap="round"><path d="M178 57 Q194 45 216 55 T254 52"/><path d="M260 34 Q253 47 268 59 T306 60"/><path d="M326 45 Q340 61 327 75 T353 93"/><path d="M208 76 Q228 62 250 78"/><path d="M282 83 Q298 69 314 82"/><path d="M357 114 Q376 116 378 100"/></g>
+    <!-- Nasal passage, continuous with nostril and nasopharynx -->
+    <path class="feature" data-part="0" d="M108 208 Q118 190 135 162 Q151 136 174 123 Q204 117 244 122 Q285 124 312 133 Q329 140 335 157 L335 220 Q331 237 319 241 L313 210 Q311 202 301 201 L153 205 Q132 206 122 214Z" fill="#fffaf0" stroke="#b68173" stroke-width="1.8"/>
+    <!-- Oral cavity and palate, de-emphasized -->
+    <path d="M146 229 Q205 220 272 220 L303 222 Q305 241 313 248 Q277 248 251 257 Q204 268 171 253 L151 246Z" fill="#eac1ae" stroke="#c49a88" stroke-width="1.4"/>
+    <path d="M149 215 Q214 208 304 210" fill="none" stroke="#ad7f70" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#dfb29e" stroke="#bf8e7c" stroke-width="1.4" stroke-linejoin="round"><path d="M311 143 C280 138 245 137 226 142 Q219 148 228 152 C250 150 280 152 310 157Z"/>
+    <path d="M318 169 C277 159 226 162 185 170 Q174 177 185 183 C228 178 279 183 318 186Z"/></g>
+    <path d="M112 207 Q119 201 127 203" fill="none" stroke="#895e50" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- olfactory mucosa at roof, bulb directly above cribriform plate -->
+    <path class="feature" data-part="1" d="M172 124 Q202 115 243 122" fill="none" stroke="#ce9b38" stroke-width="7" stroke-linecap="round"/>
+    <path d="M173 115 Q204 109 245 115" stroke="#c6b7a4" stroke-width="3" fill="none" stroke-dasharray="3 3"/>
+    <g stroke="#b28a37" stroke-width="1.5" fill="none"><path d="M183 121 L190 109"/><path d="M195 119 L199 108"/><path d="M208 119 L209 109"/><path d="M222 119 L219 110"/><path d="M235 121 L230 111"/></g>
+    <path class="feature" data-part="2" d="M178 106 Q184 97 202 96 Q224 96 242 104 L255 107 Q258 111 252 113 L203 110 Q184 112 178 106Z" fill="#e6bc62" stroke="#a97a29" stroke-width="1.8"/>
+    <path class="signal" d="M242 105 Q269 105 297 117 Q315 122 332 118" fill="none" stroke="#b08b38" stroke-width="3.5" stroke-linecap="round"/>
+    <g font-family="system-ui,sans-serif" font-size="13" font-weight="650" fill="#23463e" stroke-linecap="round" stroke-linejoin="round">
+    <text x="14" y="23">Bulb olfactiv</text><path d="M104 27 H160 L206 101" fill="none" stroke="#738a7b" stroke-width="1.3"/><circle cx="206" cy="101" r="2.5" fill="#738a7b"/>
+    <text x="14" y="77">Mucoasă</text><text x="14" y="92">olfactivă</text><path d="M94 87 H132 L185 122" fill="none" stroke="#738a7b" stroke-width="1.3"/><circle cx="185" cy="122" r="2.5" fill="#738a7b"/>
+    <text x="378" y="31">Creier</text><path d="M397 36 L363 62" fill="none" stroke="#738a7b" stroke-width="1.3"/><circle cx="363" cy="62" r="2.5" fill="#738a7b"/>
+    <text x="305" y="309">Cavitate nazală</text><path d="M352 294 L350 245 L294 193" fill="none" stroke="#738a7b" stroke-width="1.3"/><circle cx="294" cy="193" r="2.5" fill="#738a7b"/>
+    </g>
+    </svg>
+          <small>Secțiune sagitală schematică · nivel gimnazial.</small>
+        </div>
+        <div>
+          <div class="parts" id="parts"></div>
+          <div class="readout" id="readout"><h3 id="partTitle">Alege o structură</h3><p id="partText">Apasă pe un element din listă pentru a-l evidenția pe schemă și pentru a citi explicația.</p></div>
+          <div class="actions"><span class="muted" id="visited">0 / 4 structuri explorate</span><button id="next0" class="primary" disabled>Continuă misiunea →</button></div>
+        </div>
+      </div>
+    </section>
+
+    <div id="lock1" class="locked">🔒 Misiunea 02 · Explorează toate structurile pentru a trece mai departe.</div>
+    <section id="stage1" class="panel" hidden>
+      <div class="eyebrow">MISIUNEA 02</div>
+      <h2>Compară un nas liber cu un nas înfundat</h2>
+      <p>Pornește comparația și observă cum ajunge aerul cu molecule odorante la regiunea olfactivă în cele două situații. Apoi explică diferența.</p>
+      <div class="prediction">
+        <h3>Predicție</h3>
+        <label class="choice"><input type="radio" name="prediction" value="open"> Într-un nas liber, moleculele ajung mai ușor la regiunea olfactivă.</label>
+        <label class="choice"><input type="radio" name="prediction" value="blocked"> Într-un nas înfundat, moleculele ajung mai ușor la regiunea olfactivă.</label>
+      </div>
+      <div class="compare">
+        <article class="card">
+          <h3>A · Nas liber</h3>
+          <div class="sim sim-wrap open" id="simOpen">
+            <svg viewBox="0 0 470 324" role="img" aria-label="Comparație: nas liber">
+    <defs><marker id="open-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#3b9ab2"/></marker><clipPath id="open-clip"><path d="M153 24 Q192 7 246 10 Q337 6 385 47 Q414 78 414 133 L407 239 Q405 271 382 290 L202 290 Q186 283 182 271 L154 264 Q142 258 145 244 Q127 241 128 231 L136 215 Q124 211 110 210 L88 210 Q75 207 79 195 Q86 181 103 157 L133 115 Q139 103 139 83 Q136 45 153 24Z"/></clipPath></defs>
+    <rect width="470" height="324" rx="13" fill="#f7faf6"/>
+    <!-- Sagittal teaching section: face and cranial cavity -->
+    <path d="M153 24 Q192 7 246 10 Q337 6 385 47 Q414 78 414 133 L407 239 Q405 271 382 290 L202 290 Q186 283 182 271 L154 264 Q142 258 145 244 Q127 241 128 231 L136 215 Q124 211 110 210 L88 210 Q75 207 79 195 Q86 181 103 157 L133 115 Q139 103 139 83 Q136 45 153 24Z" fill="#f2d5c4" stroke="#ae8373" stroke-width="1.8"/>
+    <!-- Brain is inside the cranium; only simplified cerebral tissue is shown -->
+    <path  d="M174 35 Q212 15 265 19 Q326 18 363 44 Q391 66 391 101 Q390 128 366 138 Q340 148 318 130 L283 108 Q259 89 231 93 L181 98 Q160 99 154 83 Q149 58 174 35Z" fill="#d9d4e6" stroke="#9b91b0" stroke-width="1.7"/>
+    <g fill="none" stroke="#b3a8c9" stroke-width="1.7" stroke-linecap="round"><path d="M178 57 Q194 45 216 55 T254 52"/><path d="M260 34 Q253 47 268 59 T306 60"/><path d="M326 45 Q340 61 327 75 T353 93"/><path d="M208 76 Q228 62 250 78"/><path d="M282 83 Q298 69 314 82"/><path d="M357 114 Q376 116 378 100"/></g>
+    <!-- Nasal passage, continuous with nostril and nasopharynx -->
+    <path  d="M108 208 Q118 190 135 162 Q151 136 174 123 Q204 117 244 122 Q285 124 312 133 Q329 140 335 157 L335 220 Q331 237 319 241 L313 210 Q311 202 301 201 L153 205 Q132 206 122 214Z" fill="#fffaf0" stroke="#b68173" stroke-width="1.8"/>
+    <!-- Oral cavity and palate, de-emphasized -->
+    <path d="M146 229 Q205 220 272 220 L303 222 Q305 241 313 248 Q277 248 251 257 Q204 268 171 253 L151 246Z" fill="#eac1ae" stroke="#c49a88" stroke-width="1.4"/>
+    <path d="M149 215 Q214 208 304 210" fill="none" stroke="#ad7f70" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#dfb29e" stroke="#bf8e7c" stroke-width="1.4" stroke-linejoin="round"><path d="M311 143 C280 138 245 137 226 142 Q219 148 228 152 C250 150 280 152 310 157Z"/>
+    <path d="M318 169 C277 159 226 162 185 170 Q174 177 185 183 C228 178 279 183 318 186Z"/></g>
+    <path d="M112 207 Q119 201 127 203" fill="none" stroke="#895e50" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- olfactory mucosa at roof, bulb directly above cribriform plate -->
+    <path  d="M172 124 Q202 115 243 122" fill="none" stroke="#ce9b38" stroke-width="7" stroke-linecap="round"/>
+    <path d="M173 115 Q204 109 245 115" stroke="#c6b7a4" stroke-width="3" fill="none" stroke-dasharray="3 3"/>
+    <g stroke="#b28a37" stroke-width="1.5" fill="none"><path d="M183 121 L190 109"/><path d="M195 119 L199 108"/><path d="M208 119 L209 109"/><path d="M222 119 L219 110"/><path d="M235 121 L230 111"/></g>
+    <path  d="M178 106 Q184 97 202 96 Q224 96 242 104 L255 107 Q258 111 252 113 L203 110 Q184 112 178 106Z" fill="#e6bc62" stroke="#a97a29" stroke-width="1.8"/>
+    <path class="signal" d="M242 105 Q269 105 297 117 Q315 122 332 118" fill="none" stroke="#b08b38" stroke-width="3.5" stroke-linecap="round"/>
+    <g font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#274a43"><text x="12" y="78">Regiune</text><text x="12" y="94">olfactivă</text><path d="M83 90 H129 L184 122" fill="none" stroke="#768d81" stroke-width="1.4"/><circle cx="184" cy="122" r="2.5" fill="#768d81"/><text x="382" y="33">Creier</text><path d="M400 38 L362 62" fill="none" stroke="#768d81" stroke-width="1.4"/></g><g class="air-path" fill="none" stroke="#3b9ab2" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 5"><path d="M19 219 Q63 218 111 202 Q127 177 141 151" marker-end="url(#open-arrow)"/><path d="M141 151 Q154 130 205 128" marker-end="url(#open-arrow)"/></g>
+        <g class="molecule-group" fill="#278c78" stroke="#ffffff" stroke-width="1.1"><circle r="4.8"><animateMotion id="open-motion0" dur="1.25s" begin="indefinite" fill="freeze" path="M19 207 C54 211 84 219 111 202 Q126 176 140 151 Q155 128 181 128"/></circle><circle r="4.8"><animateMotion id="open-motion1" dur="1.31s" begin="indefinite" fill="freeze" path="M19 211 C54 213 84 219 111 202 Q126 176 140 151 Q155 128 191 132"/></circle><circle r="4.8"><animateMotion id="open-motion2" dur="1.37s" begin="indefinite" fill="freeze" path="M19 215 C54 215 84 219 111 202 Q126 176 140 151 Q155 128 201 128"/></circle><circle r="4.8"><animateMotion id="open-motion3" dur="1.43s" begin="indefinite" fill="freeze" path="M19 219 C54 217 84 219 111 202 Q126 176 140 151 Q155 128 211 132"/></circle><circle r="4.8"><animateMotion id="open-motion4" dur="1.49s" begin="indefinite" fill="freeze" path="M19 223 C54 219 84 219 111 202 Q126 176 140 151 Q155 128 221 128"/></circle><circle r="4.8"><animateMotion id="open-motion5" dur="1.55s" begin="indefinite" fill="freeze" path="M19 227 C54 221 84 219 111 202 Q126 176 140 151 Q155 128 231 132"/></circle></g>
+        <text x="15" y="242" font-family="system-ui" font-size="13" font-weight="700" fill="#286b7c">Aer inspirat</text>
+    </svg>
+          </div>
+          <p class="sim-result" id="openResult">Moleculele odorante vor fi transportate de aer către regiunea olfactivă.</p>
+        </article>
+        <article class="card">
+          <h3>B · Nas înfundat</h3>
+          <div class="sim sim-wrap blocked" id="simBlocked">
+            <svg viewBox="0 0 470 324" role="img" aria-label="Comparație: nas înfundat">
+    <defs><marker id="blocked-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#3b9ab2"/></marker><clipPath id="blocked-clip"><path d="M153 24 Q192 7 246 10 Q337 6 385 47 Q414 78 414 133 L407 239 Q405 271 382 290 L202 290 Q186 283 182 271 L154 264 Q142 258 145 244 Q127 241 128 231 L136 215 Q124 211 110 210 L88 210 Q75 207 79 195 Q86 181 103 157 L133 115 Q139 103 139 83 Q136 45 153 24Z"/></clipPath></defs>
+    <rect width="470" height="324" rx="13" fill="#f7faf6"/>
+    <!-- Sagittal teaching section: face and cranial cavity -->
+    <path d="M153 24 Q192 7 246 10 Q337 6 385 47 Q414 78 414 133 L407 239 Q405 271 382 290 L202 290 Q186 283 182 271 L154 264 Q142 258 145 244 Q127 241 128 231 L136 215 Q124 211 110 210 L88 210 Q75 207 79 195 Q86 181 103 157 L133 115 Q139 103 139 83 Q136 45 153 24Z" fill="#f2d5c4" stroke="#ae8373" stroke-width="1.8"/>
+    <!-- Brain is inside the cranium; only simplified cerebral tissue is shown -->
+    <path  d="M174 35 Q212 15 265 19 Q326 18 363 44 Q391 66 391 101 Q390 128 366 138 Q340 148 318 130 L283 108 Q259 89 231 93 L181 98 Q160 99 154 83 Q149 58 174 35Z" fill="#d9d4e6" stroke="#9b91b0" stroke-width="1.7"/>
+    <g fill="none" stroke="#b3a8c9" stroke-width="1.7" stroke-linecap="round"><path d="M178 57 Q194 45 216 55 T254 52"/><path d="M260 34 Q253 47 268 59 T306 60"/><path d="M326 45 Q340 61 327 75 T353 93"/><path d="M208 76 Q228 62 250 78"/><path d="M282 83 Q298 69 314 82"/><path d="M357 114 Q376 116 378 100"/></g>
+    <!-- Nasal passage, continuous with nostril and nasopharynx -->
+    <path  d="M108 208 Q118 190 135 162 Q151 136 174 123 Q204 117 244 122 Q285 124 312 133 Q329 140 335 157 L335 220 Q331 237 319 241 L313 210 Q311 202 301 201 L153 205 Q132 206 122 214Z" fill="#fffaf0" stroke="#b68173" stroke-width="1.8"/>
+    <!-- Oral cavity and palate, de-emphasized -->
+    <path d="M146 229 Q205 220 272 220 L303 222 Q305 241 313 248 Q277 248 251 257 Q204 268 171 253 L151 246Z" fill="#eac1ae" stroke="#c49a88" stroke-width="1.4"/>
+    <path d="M149 215 Q214 208 304 210" fill="none" stroke="#ad7f70" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#dc8b7b" stroke="#bb655a" stroke-width="1.4" stroke-linejoin="round"><path d="M311 143 C276 131 240 132 218 139 Q199 150 220 165 C255 158 280 165 311 166Z"/>
+        <path d="M318 168 C267 149 218 152 171 162 Q147 174 163 191 C207 188 269 195 318 197Z"/></g>
+    <path d="M112 207 Q119 201 127 203" fill="none" stroke="#895e50" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- olfactory mucosa at roof, bulb directly above cribriform plate -->
+    <path  d="M172 124 Q202 115 243 122" fill="none" stroke="#ce9b38" stroke-width="7" stroke-linecap="round"/>
+    <path d="M173 115 Q204 109 245 115" stroke="#c6b7a4" stroke-width="3" fill="none" stroke-dasharray="3 3"/>
+    <g stroke="#b28a37" stroke-width="1.5" fill="none"><path d="M183 121 L190 109"/><path d="M195 119 L199 108"/><path d="M208 119 L209 109"/><path d="M222 119 L219 110"/><path d="M235 121 L230 111"/></g>
+    <path  d="M178 106 Q184 97 202 96 Q224 96 242 104 L255 107 Q258 111 252 113 L203 110 Q184 112 178 106Z" fill="#e6bc62" stroke="#a97a29" stroke-width="1.8"/>
+    <path class="signal" d="M242 105 Q269 105 297 117 Q315 122 332 118" fill="none" stroke="#b08b38" stroke-width="3.5" stroke-linecap="round"/>
+    <g font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#274a43"><text x="12" y="78">Regiune</text><text x="12" y="94">olfactivă</text><path d="M83 90 H129 L184 122" fill="none" stroke="#768d81" stroke-width="1.4"/><circle cx="184" cy="122" r="2.5" fill="#768d81"/><text x="382" y="33">Creier</text><path d="M400 38 L362 62" fill="none" stroke="#768d81" stroke-width="1.4"/></g><g class="air-path" fill="none" stroke="#3b9ab2" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 5"><path d="M19 219 Q63 218 111 202 Q127 177 141 151" marker-end="url(#blocked-arrow)"/><path d="M141 151 Q154 130 188 128" stroke-opacity=".35"/></g>
+        <g class="molecule-group" fill="#278c78" stroke="#ffffff" stroke-width="1.1"><circle r="4.8"><animateMotion id="blocked-motion0" dur="1.25s" begin="indefinite" fill="freeze" path="M19 207 C54 211 84 219 111 202 Q126 176 140 151 Q155 128 181 128"/></circle><circle r="4.8"><animateMotion id="blocked-motion1" dur="1.31s" begin="indefinite" fill="freeze" path="M19 213 C54 212 88 215 111 202 Q128 184 144 186"/></circle><circle r="4.8"><animateMotion id="blocked-motion2" dur="1.37s" begin="indefinite" fill="freeze" path="M19 216 C54 214 88 215 111 202 Q128 184 147 184"/></circle><circle r="4.8"><animateMotion id="blocked-motion3" dur="1.43s" begin="indefinite" fill="freeze" path="M19 219 C54 216 88 215 111 202 Q128 184 150 182"/></circle><circle r="4.8"><animateMotion id="blocked-motion4" dur="1.49s" begin="indefinite" fill="freeze" path="M19 222 C54 218 88 215 111 202 Q128 184 153 180"/></circle><circle r="4.8"><animateMotion id="blocked-motion5" dur="1.55s" begin="indefinite" fill="freeze" path="M19 225 C54 220 88 215 111 202 Q128 184 156 178"/></circle></g>
+        <text x="15" y="242" font-family="system-ui" font-size="13" font-weight="700" fill="#286b7c">Aer inspirat</text><g font-family="system-ui" fill="#a24d42" font-size="12.5" font-weight="700"><text x="13" y="281">Mucoasă umflată</text><path d="M122 276 L146 247 L183 182" fill="none" stroke="#b26353" stroke-width="1.5"/><circle cx="183" cy="182" r="2.5" fill="#b26353"/></g>
+    </svg>
+          </div>
+          <p class="sim-result" id="blockedResult">Mucoasa nazală este umflată și îngreunează trecerea aerului.</p>
+        </article>
+      </div>
+      <div class="legend"><span><i class="air"></i>Traseul aerului</span><span><i></i>Molecule odorante</span><span><i class="bad"></i>Mucoasă umflată</span><span><i class="gold"></i>Semnal nervos către creier</span></div><p class="small">Model schematic: particulele și intensitatea semnalului sunt ilustrative, nu măsurători reale.</p>
+      <div class="note" id="conclusion" hidden><b>Explicație:</b> când nasul este înfundat, mai puține molecule odorante pot ajunge la regiunea olfactivă. De aceea, mirosul perceput poate fi mai slab sau neclar.</div>
+      <div class="actions"><button class="primary" id="run" disabled>Pornește comparația</button><button class="primary" id="next1" hidden>Continuă misiunea →</button></div>
+      <div class="feedback" id="experimentFeedback" role="status"></div>
+    </section>
+
+    <div id="lock2" class="locked">🔒 Misiunea 03 · Finalizează comparația pentru a repara circuitul.</div>
+    <section id="stage2" class="panel" hidden>
+      <div class="eyebrow">MISIUNEA 03</div>
+      <h2>Repară circuitul olfactiv</h2>
+      <p>Calculatorul laboratorului a amestecat etapele perceperii unui miros. Selectează cartonașele în ordinea corectă, de la stimul la senzația finală.</p>
+      <div id="sequence" class="sequence"></div>
+      <div id="tiles" class="order"></div>
+      <div class="actions"><button class="primary" id="checkOrder" disabled>Verifică circuitul</button><button class="secondary" id="resetOrder">Reia ordonarea</button></div>
+      <div class="feedback" id="orderFeedback" role="status"></div>
+      <details class="hint"><summary>Ai nevoie de un indiciu?</summary><p>Mai întâi intră moleculele în nas. Apoi receptorii detectează moleculele odorante, iar informația ajunge la creier.</p></details>
+      <form id="caseForm" hidden>
+        <div class="note"><b>Ultimul test:</b> În laborator observi un recipient fără etichetă și un miros iritant. Cum reacționezi?</div>
+        <label class="choice"><input type="radio" name="safe" value="0" required> Apropiez recipientul de nas ca să identific mirosul.</label>
+        <label class="choice"><input type="radio" name="safe" value="1"> Mă îndepărtez și anunț un adult, fără să miros intenționat substanța.</label>
+        <label class="choice"><input type="radio" name="safe" value="2"> Ignor situația și continui activitatea.</label>
+        <button class="primary" type="submit">Deblochează cifra secretă</button>
+        <div class="feedback" id="caseFeedback" role="status"></div>
+      </form>
+    </section>
+
+    <section id="success" class="panel victory" hidden>
+      <div class="eyebrow">ACCES AUTORIZAT</div>
+      <h2>Circuit olfactiv restabilit!</h2>
+      <p>Ai explicat cum percepem mirosurile și de ce un nas înfundat poate reduce mirosul. Notează a treia cifră a codului.</p>
+      <div class="digit">8</div>
+      <a id="return" class="primary" href="index.html#laborator">Înapoi la laborator →</a>
+    </section>
+  </main>
+</div>
+<script src="script.js"></script>
+<script>
+(()=>{
+'use strict';
+const PREVIEW=false;
+const $=id=>document.getElementById(id);
+if(PREVIEW){
+  $('back').hidden=true;
+  document.querySelector('.brand').href='#';
+  const ret=$('return');ret.textContent='Reia camera';ret.href='#';ret.onclick=e=>{e.preventDefault();location.reload()};
+}else if(typeof Lab==='undefined'||!Lab.available('nasul')){
+  $('game').hidden=true;$('blockedPage').hidden=false;return;
+}
+let stage=0;
+function progress(n){stage=n;$('progressText').textContent=n+' / 3 misiuni';$('bar').style.width=(n/3*100)+'%';$('track').setAttribute('aria-valuenow',n);for(let i=0;i<3;i++)$('step'+i).className=i<n?'done':i===n?'active':''}
+function openStage(n){progress(n);const lock=$('lock'+n),sec=$('stage'+n);if(lock)lock.hidden=true;if(sec){sec.hidden=false;sec.scrollIntoView({block:'start'})}}
+function feedback(id,msg,ok){const el=$(id);el.textContent=msg;el.className='feedback '+(ok?'ok':'bad')}
+progress(0);
+
+const parts=[
+ ['Cavitatea nazală','Aerul inspirat pătrunde prin cavitatea nazală și transportă moleculele odorante către partea superioară a nasului.'],
+ ['Mucoasa olfactivă','Se află în partea superioară a cavității nazale și conține neuroni cu receptori olfactivi, sensibili la moleculele odorante.'],
+ ['Bulbul olfactiv','Se află imediat deasupra cavității nazale. Primește informația prin fibrele nervului olfactiv și o transmite către alte regiuni ale creierului.'],
+ ['Creierul','Interpretează informația nervoasă și ne permite să recunoaștem și să comparăm mirosurile.']
+];
+const seen=new Set();
+parts.forEach((p,i)=>{
+  const b=document.createElement('button');b.type='button';b.className='part';b.textContent=(i+1)+'. '+p[0];b.setAttribute('aria-pressed','false');
+  b.onclick=()=>{
+    seen.add(i);
+    [...$('parts').children].forEach((el,j)=>{el.setAttribute('aria-pressed',String(j===i));el.classList.toggle('visited',seen.has(j))});
+    document.querySelectorAll('.anatomy .feature').forEach(x=>x.classList.toggle('lit',Number(x.dataset.part)===i));
+    $('partTitle').textContent=p[0];$('partText').textContent=p[1];$('visited').textContent=seen.size+' / 4 structuri explorate';$('next0').disabled=seen.size!==4;
+  };
+  $('parts').appendChild(b);
+});
+$('next0').onclick=()=>{if(seen.size===4&&stage===0){$('next0').disabled=true;openStage(1)}};
+
+let ran=false, passed=false;
+const radios=[...document.querySelectorAll('[name="prediction"]')];
+radios.forEach(r=>r.onchange=()=>{$('run').disabled=!radios.some(x=>x.checked);$('experimentFeedback').textContent='';$('next1').hidden=true;passed=false});
+$('run').onclick=async()=>{
+  const chosen=radios.find(x=>x.checked);if(!chosen)return;
+  $('run').disabled=true;radios.forEach(r=>r.disabled=true);$('next1').hidden=true;
+  const open=$('simOpen'), blocked=$('simBlocked');
+  open.classList.remove('play');blocked.classList.remove('play');void open.offsetWidth;
+  open.classList.add('play');blocked.classList.add('play');
+  for(let i=0;i<6;i++){for(const k of ['open','blocked']){const motion=$(k+'-motion'+i);if(motion&&motion.beginElement)motion.beginElement()}if(!matchMedia('(prefers-reduced-motion: reduce)').matches)await new Promise(r=>setTimeout(r,75));}
+  $('openResult').textContent='Moleculele urcă spre regiunea olfactivă și informația este transmisă către creier.';
+  $('blockedResult').textContent='Mucoasa umflată îngreunează traseul. Mai puține molecule ajung la regiunea olfactivă.';
+  await new Promise(r=>setTimeout(r,1550));
+  $('conclusion').hidden=false;
+  passed=chosen.value==='open';
+  feedback('experimentFeedback',passed?'Foarte bine! Ai interpretat corect comparația.':'Compară din nou cele două imagini și încearcă să vezi unde ajung mai ușor moleculele.',passed);
+  $('next1').hidden=!passed;
+  $('run').disabled=passed;
+  if(!passed){radios.forEach(r=>r.disabled=false)}
+};
+$('next1').onclick=()=>{if(passed&&stage===1){$('next1').disabled=true;openStage(2)}};
+
+const labels=['Moleculele odorante intră în nas.','Receptorii olfactivi detectează stimulul.','Informația nervoasă ajunge la bulb și apoi la creier.','Creierul interpretează mirosul.'];
+let order=[],ordered=false;const buttons={};
+for(let i=0;i<4;i++){const slot=document.createElement('div');slot.className='slot';slot.id='slot'+i;$('sequence').appendChild(slot)}
+;[2,0,3,1].forEach(i=>{const b=document.createElement('button');b.type='button';b.className='tile';b.textContent=labels[i];b.onclick=()=>{if(order.length<4&&!ordered){order.push(i);render()}};buttons[i]=b;$('tiles').appendChild(b)});
+function render(){for(let i=0;i<4;i++){$('slot'+i).textContent=order[i]===undefined?'Etapa '+(i+1):labels[order[i]];$('slot'+i).classList.toggle('filled',order[i]!==undefined);buttons[i].disabled=order.includes(i)||ordered}$('checkOrder').disabled=order.length!==4||ordered}
+render();
+$('resetOrder').onclick=()=>{if(!ordered){order=[];render();feedback('orderFeedback','Alege din nou etapele.',true)}};
+$('checkOrder').onclick=()=>{if(order.join(',')!=='0,1,2,3'){feedback('orderFeedback','Ordinea nu este corectă. Gândește-te ce se întâmplă mai întâi în nas și unde este interpretat mirosul.',false);return}ordered=true;render();$('resetOrder').disabled=true;feedback('orderFeedback','Circuit refăcut! Ai ordonat corect etapele olfacției.',true);$('caseForm').hidden=false};
+$('caseForm').onsubmit=e=>{e.preventDefault();if(!ordered)return;const sel=document.querySelector('[name="safe"]:checked');if(!sel||sel.value!=='1'){feedback('caseFeedback','Corect este să te îndepărtezi și să anunți un adult. Nu mirosi intenționat substanțe necunoscute.',false);return}if(!PREVIEW){Lab.complete('nasul','8');if(!Lab.done('nasul')){feedback('caseFeedback','Progresul nu a putut fi salvat. Verifică sesiunea.',false);return}}feedback('caseFeedback','Corect! Ai ales o reacție sigură.',true);progress(3);$('success').hidden=false;$('success').scrollIntoView({block:'start'})};
+})();
+</script>
+</body>
+</html>
