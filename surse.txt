@@ -8,5 +8,5 @@ NIDCD – Smell Disorders: https://www.nidcd.nih.gov/health/smell-disorders
 NIDCD – The Journey of Smell to the Brain: https://www.nidcd.nih.gov/news/multimedia/journey-of-smell-to-brain-text-version
 NIDCD – Taste Disorders: https://www.nidcd.nih.gov/health/taste-disorders
 OpenStax – Layers of the Skin: https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin
-Ilustrație de atmosferă: generată cu OpenAI ImageGen pentru acest toolkit; detaliile artistice nu sunt surse anatomice. Exponatele sunt decupaje ale aceleiași imagini. Schemele SVG și simulările sunt simplificate; verificați-le înaintea utilizării didactice.
+Ilustrații de atmosferă: șase imagini originale generate cu OpenAI ImageGen pentru acest toolkit, în stil cartoon educațional (imaginea principală și cinci exponate individuale). Detaliile artistice nu sunt surse anatomice. Schemele SVG și simulările sunt simplificate; verificați-le înaintea utilizării didactice.
 Cod și activități: dezvoltate cu sprijinul ChatGPT; contribuțiile și verificările echipei se documentează în fișa IAC.
