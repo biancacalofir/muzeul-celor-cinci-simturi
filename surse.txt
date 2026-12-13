@@ -1,6 +1,12 @@
-Laboratorul celor cinci simțuri – surse pentru verificarea conținutului (modelele sunt calitative și simplificate)
-National Eye Institute: https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work
-Urechea: https://www.nidcd.nih.gov/health/how-do-we-hear
-Nasul: https://www.nidcd.nih.gov/health/smell-disorders
-Limba: https://www.nidcd.nih.gov/health/taste-disorders
-Pielea: https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception
+MUZEUL CELOR CINCI SIMȚURI — Surse și credite
+Conținut științific adaptat pentru clasa a VII-a; modele didactice calitative.
+National Eye Institute – How the Eyes Work: https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work
+OpenStax – Sensory Perception: https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception
+NIDCD – How Do We Hear?: https://www.nidcd.nih.gov/health/how-do-we-hear
+NIDCD – Balance Disorders: https://www.nidcd.nih.gov/health/balance-disorders
+NIDCD – Smell Disorders: https://www.nidcd.nih.gov/health/smell-disorders
+NIDCD – The Journey of Smell to the Brain: https://www.nidcd.nih.gov/news/multimedia/journey-of-smell-to-brain-text-version
+NIDCD – Taste Disorders: https://www.nidcd.nih.gov/health/taste-disorders
+OpenStax – Layers of the Skin: https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin
+Ilustrație de atmosferă: generată cu OpenAI ImageGen pentru acest toolkit; detaliile artistice nu sunt surse anatomice. Exponatele sunt decupaje ale aceleiași imagini. Schemele SVG și simulările sunt simplificate; verificați-le înaintea utilizării didactice.
+Cod și activități: dezvoltate cu sprijinul ChatGPT; contribuțiile și verificările echipei se documentează în fișa IAC.

@@ -1,2 +1,3 @@
-Laboratorul celor cinci simțuri
-Site static pentru GitHub Pages. Încarcă toate fișierele din arhivă în rădăcina repository-ului. Toate cele cinci misiuni sunt accesibile liber. Progresul este individual, stocat în sesiunea browserului. Provocarea de sinteză este opțională.
+MUZEUL CELOR CINCI SIMȚURI
+Extrageți ZIP. Încărcați toate fișierele în directorul principal al repository-ului GitHub Pages. Înlocuiți fișierele cu același nume. Deschideți index.html pe site-ul publicat. Ghidul elevului: ghid.html.
+Acces liber în orice sală. Progresul se păstrează pe sesiune. Toate fișierele de imagine sunt incluse. Testarea în Chromium a folosit paginile și resursele inline cu stocare de sesiune simulată (navigarea către serverul local a fost restricționată); verificați linkurile și persistența pe GitHub Pages după publicare.
