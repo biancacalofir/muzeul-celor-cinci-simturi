@@ -1,12 +1,28 @@
-MUZEUL CELOR CINCI SIMȚURI — Surse și credite
-Conținut științific adaptat pentru clasa a VII-a; modele didactice calitative.
-National Eye Institute – How the Eyes Work: https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work
-OpenStax – Sensory Perception: https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception
-NIDCD – How Do We Hear?: https://www.nidcd.nih.gov/health/how-do-we-hear
-NIDCD – Balance Disorders: https://www.nidcd.nih.gov/health/balance-disorders
-NIDCD – Smell Disorders: https://www.nidcd.nih.gov/health/smell-disorders
-NIDCD – The Journey of Smell to the Brain: https://www.nidcd.nih.gov/news/multimedia/journey-of-smell-to-brain-text-version
-NIDCD – Taste Disorders: https://www.nidcd.nih.gov/health/taste-disorders
-OpenStax – Layers of the Skin: https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin
-Ilustrații de atmosferă: șase imagini originale generate cu OpenAI ImageGen pentru acest toolkit, în stil cartoon educațional (imaginea principală și cinci exponate individuale). Detaliile artistice nu sunt surse anatomice. Schemele SVG și simulările sunt simplificate; verificați-le înaintea utilizării didactice.
-Cod și activități: dezvoltate cu sprijinul ChatGPT; contribuțiile și verificările echipei se documentează în fișa IAC.
+MUZEUL CELOR CINCI SIMȚURI — Bibliografie și credite
+
+Repere curriculare și resurse de consultare în limba română
+
+Manuale școlare de clasa a VII-a
+Pop-Păcurar, I., Podar, D. (2024). Biologie. Manual pentru clasa a VII-a. Editura ART Klett.
+https://catalog.manualedigitaleart.ro/art-biologie-7-2024/v1/index.html
+Olteanu, S. (coord.), Tanur, I., Manea, C., Miricel, F., Kodjabashija, C. (2024). Biologie. Manual pentru clasa a VII-a. Editura Corint.
+https://manuale.edituracorint.ro/2024/biologie_VII_digital/index.html
+Grasu, A.-D., Cîrstoiu, J. (2024). Biologie. Manual pentru clasa a VII-a. Editura Litera.
+https://edu.litera.ro/manuale/2024_BIO7/BIO7_LITERA_digital/index.html
+
+Document curricular
+Ministerul Educației Naționale (2017). Programa școlară pentru disciplina Biologie, clasele a V-a – a VIII-a, aprobată prin OMEN nr. 3393/28.02.2017.
+https://www.edu.ro/Ordin_ministru_3393_2017
+
+Resurse educaționale digitale
+Lecții Biologie și Chimie. Biologie – clasa a VII-a. Unitatea 2: Organele de simț la om, particularități ale sensibilității la vertebrate.
+https://www.lectiibiologiechimie.ro/lec%C8%9Bii-biologie/clasa-a-vii-a
+
+Documentare suplimentară pentru autori
+Cristescu, D., Sălăvăstru, C., Voiculescu, B., Niculescu, C. Th., Cârmaciu, R. Biologie. Manual pentru clasa a XI-a. Editura Corint.
+https://edituracorint.ro/manual-cls-a-xi-a-biologie-niculescu.html
+
+Credite și precizări
+Conținutul este adaptat pentru clasa a VII-a. Schemele și simulările reprezintă modele didactice simplificate, nu măsurători sau teste medicale.
+Ilustrațiile de atmosferă ale muzeului și ilustrațiile poveștii ochilor au fost generate cu IA (OpenAI). Detaliile artistice nu constituie surse anatomice. Personajul și situațiile poveștii sunt fictive.
+Codul și activitățile au fost dezvoltate cu sprijinul ChatGPT. Contribuțiile, verificările și revizuirile echipei se documentează în fișa proiectului IAC.
